@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Perfum da Mari</title>
+    <style>
+        :root {
+            --primary: #e8b4d4;
+            --secondary: #d291bc;
+            --accent: #a2678a;
+            --dark: #4a3f5c;
+            --light: #f9f5f7;
+            --text: #333333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 0 0 20px 20px;
+            color: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .intro {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+        
+        .faq-container {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-question:hover {
+            background-color: #f9f0f5;
+        }
+        
+        .faq-question::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent);
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+        
+        .faq-item.active .faq-question::after {
+            content: '-';
+        }
+        
+        .contact-section {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        
+        .contact-btn {
+            display: inline-block;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 10px rgba(210, 145, 188, 0.3);
+        }
+        
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(210, 145, 188, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--dark);
+            font-size: 0.9rem;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .social-icon {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            transform: scale(1.1);
+            background: var(--secondary);
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            
+            header {
+                padding: 20px 0;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">💫</div>
+            <h1>Perfum da Mari</h1>
+            <p class="intro">Olá, seja muito bem-vindo(a)! Aqui você encontra respostas para as dúvidas mais comuns sobre nossos perfumes. Se não encontrar o que procura, é só nos chamar! 😊</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">Quais são as opções de entrega e prazos?</div>
+                <div class="faq-answer">
+                    <p>Trabalhamos com envio através de transportadoras parceiras. O prazo varia de 7 a 14 dias úteis, dependendo da sua localização.</p>
+                    <p>Enviamos o código de rastreamento assim que o pedido é despachado, para você acompanhar cada etapa!</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Como funciona a política de trocas e devoluções?</div>
+                <div class="faq-answer">
+                    <p>Aceitamos trocas em até 7 dias após o recebimento do produto, desde que o perfume esteja lacrado e em perfeito estado.</p>
+                    <p>Se você recebeu um produto com algum defeito ou avaria, entre em contato conosco em até 48 horas após o recebimento que resolveremos rapidinho!</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Qual a diferença entre perfumes nacionais e importados?</div>
+                <div class="faq-answer">
+                    <p>Os <strong>nacionais</strong> são produzidos aqui no Brasil, com ótima qualidade e preços mais acessíveis. Muitas vezes são versões muito fiéis às fragrâncias importadas.</p>
+                    <p>Já os <strong>importados</strong> vêm diretamente de suas marcas originais, com a composição exata desenvolvida pelas casas de perfumaria. Têm maior fixação e durabilidade, mas também um investimento maior.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">O que são Body Splashes e como usar?</div>
+                <div class="faq-answer">
+                    <p>Os Body Splashes são versões mais suaves dos perfumes, com concentração menor de essências. São perfeitos para o uso diário, após o banho ou para refrescar ao longo do dia.</p>
+                    <p>Nossa dica: use nos pulsos, pescoço e atrás das orelhas. Como têm fixação mais leve, você pode reaplicar sempre que quiser uma renovada na fragrância!</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Como escolher o perfume ideal para mim?</div>
+                <div class="faq-answer">
+                    <p>Essa é a pergunta que mais recebemos! Vamos te ajudar:</p>
+                    <ul>
+                        <li><strong>Para quem gosta de doces:</strong> fragrâncias com notas de baunilha, caramelo ou frutas vermelhas</li>
+                        <li><strong>Para quem prefere algo fresco:</strong> notas cítricas, aquáticas ou verdes</li>
+                        <li><strong>Para ocasiões especiais:</strong> perfumes amadeirados ou florais intensos</li>
+                    </ul>
+                    <p>Se estiver em dúvida, nos chame no direct que te ajudamos a encontrar sua assinatura perfumada! 💕</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Quanto tempo dura a fragrância na pele?</div>
+                <div class="faq-answer">
+                    <p>Isso varia conforme o tipo de perfume:</p>
+                    <ul>
+                        <li><strong>Perfumes importados:</strong> 6 a 12 horas</li>
+                        <li><strong>Perfumes nacionais:</strong> 4 a 8 horas</li>
+                        <li><strong>Body Splashes:</strong> 2 a 4 horas</li>
+                    </ul>
+                    <p>Dica preciosa: aplicar sobre a pele hidratada (com hidratante sem cheiro) ajuda a prolongar a duração da fragrância!</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Quais são as formas de pagamento?</div>
+                <div class="faq-answer">
+                    <p>Aceitamos:</p>
+                    <ul>
+                        <li>Cartão de crédito (até 12x sem juros)</li>
+                        <li>PIX (com 5% de desconto)</li>
+                        <li>Transferência bancária</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Os perfumes são originais?</div>
+                <div class="faq-answer">
+                    <p>Sim, todos os nossos produtos são 100% originais! Trabalhamos apenas com fornecedores autorizados e temos todo o cuidado na seleção de cada fragrância.</p>
+                    <p>Os importados vêm com nota fiscal de importação e os nacionais com nota fiscal brasileira. A qualidade e originalidade são nossa prioridade máxima! ✨</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact-section">
+            <h2>Não encontrou sua resposta?</h2>
+            <p>Estamos aqui para ajudar! Entre em contato conosco, será um prazer conversar com você.</p>
+            <a href="https://www.tiktok.com/@seu_perfil" class="contact-btn">Falar no Direct do TikTok</a>
+            
+            <div class="social-links">
+                <a href="#" class="social-icon">💬</a>
+                <a href="#" class="social-icon">📷</a>
+                <a href="#" class="social-icon">📧</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Obrigada por visitar a Perfum da Mari! Volte sempre que precisar. 💖</p>
+            <p><small>© 2023 Perfum da Mari - Todos os direitos reservados</small></p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                
+                question.addEventListener('click', () => {
+                    // Fecha todos os outros itens
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    
+                    // Abre/fecha o item clicado
+                    item.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
